@@ -50,6 +50,20 @@ I'm drawn to what happens **under the hood**: memory management, system architec
 
 ## 🚀 Featured Projects
 
+### 🕶️ [Agent Smith](https://github.com/elinakarout/agent_smith)
+> Autonomous code agent that thinks, writes Python, runs it in a secure sandbox, and reads the result until the task is solved.
+
+A deep dive into agentic AI and secure code execution, built in a team of three. The challenge: instead of JSON tool calls, let the model write ordinary Python that calls MCP tools as functions, then evaluate it on MBPP and SWE-bench Verified, without any agent framework.
+
+- Built the orchestration loop from scratch (prompting, code extraction, execution, feedback, budget management) with no LangChain or similar frameworks
+- Designed a standard-library-only sandbox in a separate process: import allowlist, filesystem restrictions, network guard, memory limit, and timeouts
+- Exposed tools through MCP servers (stdio and streamable HTTP), with Docker-based environments for fixing real GitHub issues
+- Added an LLM provider layer with free-tier key rotation and provider fallback
+- Benchmarked 6 models on SWE-bench tasks, with the best model solving 3/3, and an ablation showing prompt rules lifted the verified-tests rate from 1/3 to 3/3
+- Written in **Python**
+
+---
+
 ### 🐾 [Vet Clinic Web App](https://github.com/elinakarout/Vet-Clinic-Web-App)
 > Full-stack veterinary clinic platform with role-based accounts, appointment scheduling, and an AI assistant grounded in a clinic knowledge base.
 
