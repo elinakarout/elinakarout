@@ -30,6 +30,9 @@ I'm drawn to what happens **under the hood**: memory management, system architec
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Frameworks & Libraries**
 
@@ -37,6 +40,8 @@ I'm drawn to what happens **under the hood**: memory management, system architec
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 **Tools & Environment**
 
@@ -175,11 +180,9 @@ A deep dive into algorithmic thinking and complexity optimization. The challenge
 
 <div align="center">
 
-![Elina's GitHub Stats](https://github-readme-stats.vercel.app/api?username=elinakarout&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=elinakarout&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=elinakarout&theme=tokyonight&hide_border=true)
+<img height="160" alt="Elina's GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elinakarout&theme=tokyonight" />
+<img height="160" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=elinakarout&theme=tokyonight&hide_border=true" />
+<img height="160" alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=elinakarout&theme=tokyonight" />
 
 </div>
 
